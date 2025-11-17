@@ -15,7 +15,6 @@ public class BankDetail {
 		
 		
 		System.out.println(b.bankName);
-		System.out.println(b.branch);
 		
 		
 		
