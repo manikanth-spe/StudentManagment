@@ -16,8 +16,7 @@ public class BankDetail {
 		
 		System.out.println(b.bankName);
 		System.out.println(b.branch);
-		System.out.println(b.accountHolderName);
-		System.out.println(b.accountType);
+		
 		
 		
 	}
