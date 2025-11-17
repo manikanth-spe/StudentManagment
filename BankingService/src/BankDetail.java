@@ -18,8 +18,7 @@ public class BankDetail {
 		System.out.println(b.branch);
 		System.out.println(b.accountHolderName);
 		System.out.println(b.accountType);
-		System.out.println(b.ifscCode);
-		System.out.println(b.balance);
+		
 		
 	}
 
